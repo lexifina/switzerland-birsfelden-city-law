@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Birsfelden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-11-29 05:40 UTC, Birsfelden: Systematische Sammlung (lex.birsfelden.ch): 22 Adressen gelesen; 2 hinzugefügt, 0 geändert, 0 entfernt; Änderungen gefunden; 12 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-11-30 05:44 UTC, Birsfelden: Systematische Sammlung (lex.birsfelden.ch): 21 Adressen gelesen; 2 hinzugefügt, 0 geändert, 0 entfernt; Änderungen gefunden; 12 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Birsfelden: Systematische Sammlung (lex.birsfelden.ch)](https://lex.birsfelden.ch/) | `<act>/` | täglich | 2026-11-29 05:40 UTC | Änderungen gefunden | beobachtet |
+| [Birsfelden: Systematische Sammlung (lex.birsfelden.ch)](https://lex.birsfelden.ch/) | `<act>/` | täglich | 2026-11-30 05:44 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-30 05:44](checks/2026-11.md#ch-lexwork-birsfelden-city-20261130t054401z) | lexwork-birsfelden-city | 21 | 2 | 0 | 0 | 12 (0) | Änderungen gefunden `verify-differ` | — |
 | [2026-11-29 05:40](checks/2026-11.md#ch-lexwork-birsfelden-city-20261129t054003z) | lexwork-birsfelden-city | 22 | 2 | 0 | 0 | 12 (0) | Änderungen gefunden `verify-differ` | — |
 | [2026-11-28 05:47](checks/2026-11.md#ch-lexwork-birsfelden-city-20261128t054747z) | lexwork-birsfelden-city | 22 | 2 | 0 | 0 | 12 (0) | Änderungen gefunden `verify-differ` | — |
 | [2026-11-27 05:50](checks/2026-11.md#ch-lexwork-birsfelden-city-20261127t055012z) | lexwork-birsfelden-city | 22 | 2 | 0 | 0 | 12 (0) | Änderungen gefunden `verify-differ` | — |
