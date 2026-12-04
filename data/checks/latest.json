@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:24:46Z",
+ "generated": "2026-12-04T06:29:05Z",
  "latest": {
   "lexwork-birsfelden-city|switzerland/basel-landschaft/birsfelden/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 72,
     "source_in_scope": 74
    },
-   "check_id": "ch-lexwork-birsfelden-city-20261203T054341Z",
+   "check_id": "ch-lexwork-birsfelden-city-20261204T054455Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/birsfelden/acts",
    "error": null,
-   "finished": "2026-12-03T05:44:09Z",
+   "finished": "2026-12-04T05:45:23Z",
    "flags": [
     {
-     "detail": "1 of 21 texts differ from the source",
+     "detail": "1 of 20 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -55,7 +55,7 @@
    },
    "snapshot": "106 entries, 106 in force (lex.birsfelden.ch)",
    "source": "lexwork-birsfelden-city",
-   "started": "2026-12-03T05:43:41Z",
+   "started": "2026-12-04T05:44:55Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -78,7 +78,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 12,
-    "versions_checked": 21,
+    "versions_checked": 20,
     "versions_differ": 1
    }
   }
