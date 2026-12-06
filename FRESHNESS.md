@@ -8,7 +8,7 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Birsfelden: Systematische Sammlung (lex.birsfelden.ch) · `switzerland/basel-landschaft/birsfelden/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-05 05:42 UTC**.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-06 05:52 UTC**.
 - Vorschriften hier: 72; aktuell gegenüber der Quelle: 72; an der Quelle geändert seit der Fassung hier: 2; nicht mehr an der Quelle: 0.
 - In diesem Lesen mit der Quelle verglichen: 12 der 72 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
 - Nicht veröffentlicht: 12 (neu an der Quelle, hier noch nicht veröffentlicht: 2, hier vorhanden, an der Quelle nicht mehr: 10); ohne Grund: 0.
