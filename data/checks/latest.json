@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:27:41Z",
+ "generated": "2026-12-08T06:31:42Z",
  "latest": {
   "lexwork-birsfelden-city|switzerland/basel-landschaft/birsfelden/acts": {
    "attempt": 1,
@@ -13,7 +13,7 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 11,
+    "checked": 12,
     "current": 72,
     "gone": 0,
     "held": 72,
@@ -23,26 +23,26 @@
     "repo": 72,
     "source_in_scope": 74
    },
-   "check_id": "ch-lexwork-birsfelden-city-20261207T054550Z",
+   "check_id": "ch-lexwork-birsfelden-city-20261208T054836Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/birsfelden/acts",
    "error": null,
-   "finished": "2026-12-07T05:46:16Z",
+   "finished": "2026-12-08T05:49:03Z",
    "flags": [
     {
-     "detail": "1 of 14 texts differ from the source",
+     "detail": "1 of 16 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
    "gap": 12,
-   "note": "lex.birsfelden.ch: index of 106 acts (106 in force); held 72; 2 in force and in scope not held yet, 22 out of scope (land-use plans, concessions, directives, forms: as the builder), 10 published only as PDF; 11 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "note": "lex.birsfelden.ch: index of 106 acts (106 in force); held 72; 2 in force and in scope not held yet, 22 out of scope (land-use plans, concessions, directives, forms: as the builder), 10 published only as PDF; 12 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 21,
+   "requests": 22,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -55,7 +55,7 @@
    },
    "snapshot": "106 entries, 106 in force (lex.birsfelden.ch)",
    "source": "lexwork-birsfelden-city",
-   "started": "2026-12-07T05:45:50Z",
+   "started": "2026-12-08T05:48:36Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -73,12 +73,12 @@
      "7.6-4 (7-6-4): 2025-09-01"
     ],
     "held": 72,
-    "method": "each act compared this check (11 of 72: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from lex.birsfelden.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (12 of 72: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from lex.birsfelden.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": false,
-    "swept": 11,
-    "versions_checked": 14,
+    "swept": 12,
+    "versions_checked": 16,
     "versions_differ": 1
    }
   }
