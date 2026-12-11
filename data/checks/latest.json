@@ -1,86 +1,37 @@
 {
- "generated": "2026-12-10T00:54:00Z",
+ "generated": "2026-12-11T15:08:11Z",
  "latest": {
   "lexwork-birsfelden-city|switzerland/basel-landschaft/birsfelden/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
-    "match_old": 0,
-    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
-    "sampled": 5,
-    "unreadable": 0
-   },
-   "census": {
-    "checked": 12,
-    "current": 72,
-    "gone": 0,
-    "held": 72,
-    "not_at_source": 10,
-    "out_of_scope": 22,
-    "pending": 2,
-    "repo": 72,
-    "source_in_scope": 74
-   },
-   "check_id": "ch-lexwork-birsfelden-city-20261210T001117Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ch-lexwork-birsfelden-city-20261211T150620Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/birsfelden/acts",
-   "error": null,
-   "finished": "2026-12-10T00:11:47Z",
-   "flags": [
-    {
-     "detail": "1 of 20 texts differ from the source",
-     "flag": "verify-differ"
-    }
-   ],
-   "gap": 12,
-   "note": "lex.birsfelden.ch: index of 106 acts (106 in force); held 72; 2 in force and in scope not held yet, 22 out of scope (land-use plans, concessions, directives, forms: as the builder), 10 published only as PDF; 12 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "changed",
+   "error": "RuntimeError: switzerland-birsfelden-city-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:06:22Z",
+   "flags": [],
+   "gap": 0,
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 22,
+   "requests": 0,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "1.7-1",
-     "9.5-1"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
-   "snapshot": "106 entries, 106 in force (lex.birsfelden.ch)",
+   "snapshot": null,
    "source": "lexwork-birsfelden-city",
-   "started": "2026-12-10T00:11:17Z",
+   "started": "2026-12-11T15:06:20Z",
    "unexplained": 0,
-   "update": {
-    "left_for_next_check": 0,
-    "letters_check_dropped": {},
-    "new": 0,
-    "nothing_new": 1,
-    "parts": [],
-    "pdf_only": 0,
-    "re_read": 0,
-    "unreadable": 0
-   },
-   "verify": {
-    "cycle_days": 7,
-    "examples": [
-     "7.6-4 (7-6-4): 2025-09-01"
-    ],
-    "held": 72,
-    "method": "each act compared this check (12 of 72: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from lex.birsfelden.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {},
-    "not_compared_why": null,
-    "ok": false,
-    "swept": 12,
-    "versions_checked": 20,
-    "versions_differ": 1
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
