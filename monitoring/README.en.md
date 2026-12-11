@@ -6,18 +6,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Birsfelden only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:11 UTC, Birsfelden: systematic collection (lex.birsfelden.ch): 22 addresses read; 2 added, 0 changed, 0 removed; changes found; 12 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-11 15:06 UTC, Birsfelden: systematic collection (lex.birsfelden.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Birsfelden: systematic collection (lex.birsfelden.ch)](https://lex.birsfelden.ch/) | `<act>/` | daily | 2026-12-10 00:11 UTC | changes found | watched |
+| [Birsfelden: systematic collection (lex.birsfelden.ch)](https://lex.birsfelden.ch/) | `<act>/` | daily | 2026-12-10 00:11 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:06](checks/2026-12.md#ch-lexwork-birsfelden-city-20261211t150620z) | lexwork-birsfelden-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:06](checks/2026-12.md#ch-lexwork-birsfelden-city-20261211t140632z) | lexwork-birsfelden-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:06](checks/2026-12.md#ch-lexwork-birsfelden-city-20261211t130637z) | lexwork-birsfelden-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:06](checks/2026-12.md#ch-lexwork-birsfelden-city-20261211t120644z) | lexwork-birsfelden-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:21](checks/2026-12.md#ch-lexwork-birsfelden-city-20261211t112121z) | lexwork-birsfelden-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:06](checks/2026-12.md#ch-lexwork-birsfelden-city-20261211t100628z) | lexwork-birsfelden-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:06](checks/2026-12.md#ch-lexwork-birsfelden-city-20261211t090629z) | lexwork-birsfelden-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:28](checks/2026-12.md#ch-lexwork-birsfelden-city-20261211t052851z) | lexwork-birsfelden-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:11](checks/2026-12.md#ch-lexwork-birsfelden-city-20261210t001117z) | lexwork-birsfelden-city | 22 | 2 | 0 | 0 | 12 (0) | changes found `verify-differ` | — |
 | [2026-12-09 15:43](checks/2026-12.md#ch-lexwork-birsfelden-city-20261209t154322z) | lexwork-birsfelden-city | 22 | 2 | 0 | 0 | 12 (0) | changes found `verify-differ` | — |
 | [2026-12-08 05:48](checks/2026-12.md#ch-lexwork-birsfelden-city-20261208t054836z) | lexwork-birsfelden-city | 22 | 2 | 0 | 0 | 12 (0) | changes found `verify-differ` | — |
