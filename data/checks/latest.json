@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:08:11Z",
+ "generated": "2026-12-12T15:08:04Z",
  "latest": {
   "lexwork-birsfelden-city|switzerland/basel-landschaft/birsfelden/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-birsfelden-city-20261211T150620Z",
+   "check_id": "ch-lexwork-birsfelden-city-20261212T150618Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/birsfelden/acts",
    "error": "RuntimeError: switzerland-birsfelden-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:06:22Z",
+   "finished": "2026-12-12T15:06:19Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-birsfelden-city",
-   "started": "2026-12-11T15:06:20Z",
+   "started": "2026-12-12T15:06:18Z",
    "unexplained": 0,
    "verify": null
   }
