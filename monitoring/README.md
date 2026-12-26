@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Birsfelden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-22 15:06 UTC, Birsfelden: Systematische Sammlung (lex.birsfelden.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-26 21:24 UTC, Birsfelden: Systematische Sammlung (lex.birsfelden.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,9 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-birsfelden-city-20261226t212429z) | lexwork-birsfelden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-birsfelden-city-20261223t080910z) | lexwork-birsfelden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 05:19](checks/2026-12.md#ch-lexwork-birsfelden-city-20261223t051948z) | lexwork-birsfelden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 15:06](checks/2026-12.md#ch-lexwork-birsfelden-city-20261222t150650z) | lexwork-birsfelden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-birsfelden-city-20261222t140928z) | lexwork-birsfelden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-birsfelden-city-20261222t130908z) | lexwork-birsfelden-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -122,10 +125,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-11-29 05:40](checks/2026-11.md#ch-lexwork-birsfelden-city-20261129t054003z) | lexwork-birsfelden-city | 22 | 2 | 0 | 0 | 12 (0) | Änderungen gefunden `verify-differ` | — |
 | [2026-11-28 05:47](checks/2026-11.md#ch-lexwork-birsfelden-city-20261128t054747z) | lexwork-birsfelden-city | 22 | 2 | 0 | 0 | 12 (0) | Änderungen gefunden `verify-differ` | — |
 | [2026-11-27 05:50](checks/2026-11.md#ch-lexwork-birsfelden-city-20261127t055012z) | lexwork-birsfelden-city | 22 | 2 | 0 | 0 | 12 (0) | Änderungen gefunden `verify-differ` | — |
-| [2026-11-26 05:48](checks/2026-11.md#ch-lexwork-birsfelden-city-20261126t054810z) | lexwork-birsfelden-city | 22 | 2 | 0 | 0 | 12 (0) | Änderungen gefunden `verify-differ` | — |
-| [2026-11-25 06:00](checks/2026-11.md#ch-lexwork-birsfelden-city-20261125t060020z) | lexwork-birsfelden-city | 78 | 73 | 0 | 0 | 12 (0) | Änderungen gefunden `verify-differ` | [95](https://github.com/lexifina/switzerland-birsfelden-city-law/compare/62cb35482f67...405cf8b427b3) |
-| [2026-11-24 14:33](checks/2026-11.md#ch-lexwork-birsfelden-city-20261124t143330z) | lexwork-birsfelden-city | 77 | 73 | 0 | 0 | 83 (0) | die Prüfung ist fehlgeschlagen | — |
-| [2026-11-24 11:59](checks/2026-11.md#ch-lexwork-birsfelden-city-20261124t115947z) | lexwork-birsfelden-city | 112 | 83 | 0 | 0 | 83 (0) | die Prüfung ist fehlgeschlagen | — |
 
 ## Selbst prüfen
 
