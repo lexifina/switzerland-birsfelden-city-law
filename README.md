@@ -14,7 +14,7 @@ The text is in German, exactly as the municipality publishes it.
 
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
-| `1-1-1/` | Gemeindeordnung (SRS 1.1-1) | 1 | as enacted, 1 February 2024 |
+| `1/1-1-1/` | Gemeindeordnung (SRS 1.1-1) | 1 | as enacted, 1 February 2024 |
 
 ## Source
 

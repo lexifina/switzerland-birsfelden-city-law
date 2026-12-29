@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "1-1-1",
-   "path": "1-1-1",
+   "path": "1/1-1-1",
    "id": "CRS, Beschluss vom 2023-09-25",
    "eli": null,
    "title": "Gemeindeordnung",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "1-1-2",
-   "path": "1-1-2",
+   "path": "1/1-1-2",
    "id": null,
    "eli": null,
    "title": "Verwaltungs- und Organisationsreglement",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "1-2-1",
-   "path": "1-2-1",
+   "path": "1/1-2-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Information",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "1-2-2",
-   "path": "1-2-2",
+   "path": "1/1-2-2",
    "id": null,
    "eli": null,
    "title": "Verordnung über die interne Information bei besonderen Ereignissen",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "1-2-3",
-   "path": "1-2-3",
+   "path": "1/1-2-3",
    "id": null,
    "eli": null,
    "title": "ICT-Verordnung",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "1-3-1",
-   "path": "1-3-1",
+   "path": "1/1-3-1",
    "id": null,
    "eli": null,
    "title": "Einbürgerungsreglement",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "1-4-2",
-   "path": "1-4-2",
+   "path": "1/1-4-2",
    "id": null,
    "eli": null,
    "title": "Reglement über den Prospektversand und die Benützung der Plakatständer bei Volkswahlen",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "1-6-1",
-   "path": "1-6-1",
+   "path": "1/1-6-1",
    "id": null,
    "eli": null,
    "title": "Reglement über die Vergütung an Behörden, Kontrollorgane, Kommissionen und nebenamtliche Funktionen der Gemeinde Birsfelden",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "1-6-1-1",
-   "path": "1-6-1-1",
+   "path": "1/1-6-1-1",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Reglement über die Vergütung an Behörden, Kontrollorgane, Kommissionen und nebenamtliche Funktionen (Behördenreglement)",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "1-6-2",
-   "path": "1-6-2",
+   "path": "1/1-6-2",
    "id": null,
    "eli": null,
    "title": "Geschäftsordnung des Gemeinderates",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "1-6-3",
-   "path": "1-6-3",
+   "path": "1/1-6-3",
    "id": null,
    "eli": null,
    "title": "Reglement für die Gemeindekommission",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "1-6-4",
-   "path": "1-6-4",
+   "path": "1/1-6-4",
    "id": null,
    "eli": null,
    "title": "Kompetenzordnung",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "1-6-6",
-   "path": "1-6-6",
+   "path": "1/1-6-6",
    "id": null,
    "eli": null,
    "title": "Verordnung der Bau- und Planungskommission (BPK)",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "1-7-1",
-   "path": "1-7-1",
+   "path": "1/1-7-1",
    "id": null,
    "eli": null,
    "title": "Personalreglement",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "1-7-1-1",
-   "path": "1-7-1-1",
+   "path": "1/1-7-1-1",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Personalreglement",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "1-7-1-2",
-   "path": "1-7-1-2",
+   "path": "1/1-7-1-2",
    "id": null,
    "eli": null,
    "title": "Verordnung Arbeiten im Home-Office",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "1-7-1-3",
-   "path": "1-7-1-3",
+   "path": "1/1-7-1-3",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Schutz der Persönlichkeit (Schutz vor allen Formen von Diskriminierung, Mobbing und sexueller Belästigung)",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "1-7-1-4",
-   "path": "1-7-1-4",
+   "path": "1/1-7-1-4",
    "id": null,
    "eli": null,
    "title": "Feuerwehrdienst durch Gemeindepersonal während der Arbeitszeit - Richtlinien",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "1-7-3",
-   "path": "1-7-3",
+   "path": "1/1-7-3",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Organisation, die Rechte, Pflichten und Aufgaben des Personalrates",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "1-7-4",
-   "path": "1-7-4",
+   "path": "1/1-7-4",
    "id": null,
    "eli": null,
    "title": "Verordnung über das betriebliche Vorschlagswesen",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "4-1-1",
-   "path": "4-1-1",
+   "path": "4/4-1-1",
    "id": null,
    "eli": null,
    "title": "Reglement über die familienergänzende Kinderbetreuung",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "4-2-3",
-   "path": "4-2-3",
+   "path": "4/4-2-3",
    "id": null,
    "eli": null,
    "title": "Reglement über die Kinder- und Jugendzahnpflege",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "4-7-1",
-   "path": "4-7-1",
+   "path": "4/4-7-1",
    "id": null,
    "eli": null,
    "title": "Reglement betreffend die Jugendbibliothek",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "4-7-1-1",
-   "path": "4-7-1-1",
+   "path": "4/4-7-1-1",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Reglement betreffend die Freizeit- und Schulbibliothek",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "4-7-2",
-   "path": "4-7-2",
+   "path": "4/4-7-2",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend das Birsfelder Museum",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "4-7-3",
-   "path": "4-7-3",
+   "path": "4/4-7-3",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend den Preis für Birsfelder Freiwilligenarbeit",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "5-1-1",
-   "path": "5-1-1",
+   "path": "5/5-1-1",
    "id": null,
    "eli": null,
    "title": "Polizeireglement",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "5-5-1",
-   "path": "5-5-1",
+   "path": "5/5-5-1",
    "id": null,
    "eli": null,
    "title": "Reglement über die Feuerwehr",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "5-5-1-1",
-   "path": "5-5-1-1",
+   "path": "5/5-5-1-1",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Feuerwehrreglement",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "6-1-1",
-   "path": "6-1-1",
+   "path": "6/6-1-1",
    "id": null,
    "eli": null,
    "title": "Reglement betreffend die Globalbudgetierung",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "6-1-2",
-   "path": "6-1-2",
+   "path": "6/6-1-2",
    "id": null,
    "eli": null,
    "title": "Reglement betreffend den globalen Leistungsauftrag",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "6-3-1",
-   "path": "6-3-1",
+   "path": "6/6-3-1",
    "id": null,
    "eli": null,
    "title": "Steuerreglement",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "6-4-1",
-   "path": "6-4-1",
+   "path": "6/6-4-1",
    "id": null,
    "eli": null,
    "title": "Gebührenordnung",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "6-5-1",
-   "path": "6-5-1",
+   "path": "6/6-5-1",
    "id": null,
    "eli": null,
    "title": "Richtlinien für Unterstützungs- und Mitgliedschaftsbeiträge",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "6-6-1",
-   "path": "6-6-1",
+   "path": "6/6-6-1",
    "id": null,
    "eli": null,
    "title": "Benutzungsordnung Schwimmhalle Birsfelden",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "6-6-1-1",
-   "path": "6-6-1-1",
+   "path": "6/6-6-1-1",
    "id": null,
    "eli": null,
    "title": "Betriebsordnung zur Videoüberwachung in der Turn- und Schwimmhalle Birsfelden",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "6-6-2",
-   "path": "6-6-2",
+   "path": "6/6-6-2",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend die Benützung der öffentlichen Gebäude, Anlagen und Einrichtungen",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "6-6-3",
-   "path": "6-6-3",
+   "path": "6/6-6-3",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend die Benützung der Sporthalle",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "6-6-4",
-   "path": "6-6-4",
+   "path": "6/6-6-4",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend die Benutzung der Sportanlage «Sternenfeld»",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "6-8-1",
-   "path": "6-8-1",
+   "path": "6/6-8-1",
    "id": null,
    "eli": null,
    "title": "Beschaffungsordnung",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "7-1-2",
-   "path": "7-1-2",
+   "path": "7/7-1-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die Erstellung von privaten Parkplätzen",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "7-3-1",
-   "path": "7-3-1",
+   "path": "7/7-3-1",
    "id": null,
    "eli": null,
    "title": "Reglement über die Feuerungskontrolle",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "7-3-1-1",
-   "path": "7-3-1-1",
+   "path": "7/7-3-1-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Feuerungskontrolle",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "7-4-3-1",
-   "path": "7-4-3-1",
+   "path": "7/7-4-3-1",
    "id": null,
    "eli": null,
    "title": "Wasserreglement",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "7-4-3-1-1",
-   "path": "7-4-3-1-1",
+   "path": "7/7-4-3-1-1",
    "id": null,
    "eli": null,
    "title": "Verordung zum Wasserreglement",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "7-4-3-2",
-   "path": "7-4-3-2",
+   "path": "7/7-4-3-2",
    "id": null,
    "eli": null,
    "title": "Abwasserreglement",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "7-4-3-2-1",
-   "path": "7-4-3-2-1",
+   "path": "7/7-4-3-2-1",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Abwasserreglement",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "7-4-4-1",
-   "path": "7-4-4-1",
+   "path": "7/7-4-4-1",
    "id": null,
    "eli": null,
    "title": "Abfallreglement",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "7-4-4-1-1",
-   "path": "7-4-4-1-1",
+   "path": "7/7-4-4-1-1",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Abfallreglement",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "7-4-5-1",
-   "path": "7-4-5-1",
+   "path": "7/7-4-5-1",
    "id": null,
    "eli": null,
    "title": "Reglement über das Multimedianetz (MMN)",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "7-4-5-1-1",
-   "path": "7-4-5-1-1",
+   "path": "7/7-4-5-1-1",
    "id": null,
    "eli": null,
    "title": "Ausführungsverordnung zum Reglement über das Multimedianetz (MMN) Birsfelden.",
@@ -1073,7 +1073,7 @@
   },
   {
    "slug": "7-6-3",
-   "path": "7-6-3",
+   "path": "7/7-6-3",
    "id": null,
    "eli": null,
    "title": "Reglement über Reklamen und Signale",
@@ -1094,7 +1094,7 @@
   },
   {
    "slug": "7-7-1-1",
-   "path": "7-7-1-1",
+   "path": "7/7-7-1-1",
    "id": null,
    "eli": null,
    "title": "Ausführungsverordnung zum Reglement über das unbeschränkte Parkieren",
@@ -1115,7 +1115,7 @@
   },
   {
    "slug": "8-2-1",
-   "path": "8-2-1",
+   "path": "8/8-2-1",
    "id": null,
    "eli": null,
    "title": "Reglement über das Bestattungs- und Friedhofswesen",
@@ -1136,7 +1136,7 @@
   },
   {
    "slug": "8-2-1-1",
-   "path": "8-2-1-1",
+   "path": "8/8-2-1-1",
    "id": null,
    "eli": null,
    "title": "Ausführungs- und Gebührenordnung zum Reglement über das Bestattungs- und Friedhofwesen",
@@ -1157,7 +1157,7 @@
   },
   {
    "slug": "8-3-1",
-   "path": "8-3-1",
+   "path": "8/8-3-1",
    "id": null,
    "eli": null,
    "title": "Reglement über die Hundehaltung",
@@ -1178,7 +1178,7 @@
   },
   {
    "slug": "8-7-1",
-   "path": "8-7-1",
+   "path": "8/8-7-1",
    "id": null,
    "eli": null,
    "title": "Treffpunkt Lavater: Benutzervorschriften",
@@ -1199,7 +1199,7 @@
   },
   {
    "slug": "8-7-2",
-   "path": "8-7-2",
+   "path": "8/8-7-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die Begrenzung von Zusatzbeiträgen zu den Ergänzungsleistungen",
@@ -1220,7 +1220,7 @@
   },
   {
    "slug": "8-7-2-1",
-   "path": "8-7-2-1",
+   "path": "8/8-7-2-1",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Reglement über die Begrenzung von Zusatzbeiträgen zu den Ergänzungsleistungen",
@@ -1241,7 +1241,7 @@
   },
   {
    "slug": "8-7-3",
-   "path": "8-7-3",
+   "path": "8/8-7-3",
    "id": null,
    "eli": null,
    "title": "Reglement über die Organisation der Sozialhilfe",
@@ -1262,7 +1262,7 @@
   },
   {
    "slug": "8-7-3-1",
-   "path": "8-7-3-1",
+   "path": "8/8-7-3-1",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Reglement über die Organisation der Sozialhilfe",
@@ -1283,7 +1283,7 @@
   },
   {
    "slug": "8-8-1",
-   "path": "8-8-1",
+   "path": "8/8-8-1",
    "id": null,
    "eli": null,
    "title": "Reglement über die Ausrichtung von Mietzinsbeiträgen",
@@ -1304,7 +1304,7 @@
   },
   {
    "slug": "8-8-1-1",
-   "path": "8-8-1-1",
+   "path": "8/8-8-1-1",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Reglement über die Ausrichtung von Mietzinsbeiträgen",
@@ -1325,7 +1325,7 @@
   },
   {
    "slug": "8-8-2",
-   "path": "8-8-2",
+   "path": "8/8-8-2",
    "id": null,
    "eli": null,
    "title": "Reglement zur Förderung der Wohnungsvielfalt und des preisgünstigen Wohnangebots",
@@ -1346,7 +1346,7 @@
   },
   {
    "slug": "8-8-3",
-   "path": "8-8-3",
+   "path": "8/8-8-3",
    "id": null,
    "eli": null,
    "title": "Gemeinderatsverordnung über den Wohnungsexperten bzw. die Wohnungsexpertin",
@@ -1367,7 +1367,7 @@
   },
   {
    "slug": "9-5-1",
-   "path": "9-5-1",
+   "path": "9/9-5-1",
    "id": null,
    "eli": null,
    "title": "Marktreglement",
@@ -1388,7 +1388,7 @@
   },
   {
    "slug": "9-5-1-2",
-   "path": "9-5-1-2",
+   "path": "9/9-5-1-2",
    "id": null,
    "eli": null,
    "title": "Vollzugs- und Gebührenordnung zum Marktreglement der Einwohnergemeinde Birsfelden",
@@ -1409,7 +1409,7 @@
   },
   {
    "slug": "9-5-2",
-   "path": "9-5-2",
+   "path": "9/9-5-2",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Erteilung von Gelegenheitswirtschaftsbewilligungen und Freinachtbewilligungen",
@@ -1430,7 +1430,7 @@
   },
   {
    "slug": "1-1-2-2",
-   "path": "1-1-2-2",
+   "path": "1/1-1-2-2",
    "id": null,
    "eli": null,
    "title": "Verwaltungs- und Organisationsreglement",
@@ -1451,7 +1451,7 @@
   },
   {
    "slug": "1-2-1-2",
-   "path": "1-2-1-2",
+   "path": "1/1-2-1-2",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Information",
@@ -1472,7 +1472,7 @@
   },
   {
    "slug": "1-2-2-2",
-   "path": "1-2-2-2",
+   "path": "1/1-2-2-2",
    "id": "CRS, Beschluss vom 1994-11-01",
    "eli": null,
    "title": "Verordnung über die interne Information bei besonderen Ereignissen",
@@ -1493,7 +1493,7 @@
   },
   {
    "slug": "1-2-3-2",
-   "path": "1-2-3-2",
+   "path": "1/1-2-3-2",
    "id": "CRS, Beschluss vom 2023-12-19",
    "eli": null,
    "title": "ICT-Verordnung",
@@ -1514,7 +1514,7 @@
   },
   {
    "slug": "1-3-1-2",
-   "path": "1-3-1-2",
+   "path": "1/1-3-1-2",
    "id": null,
    "eli": null,
    "title": "Einbürgerungsreglement",
@@ -1535,7 +1535,7 @@
   },
   {
    "slug": "1-4-2-2",
-   "path": "1-4-2-2",
+   "path": "1/1-4-2-2",
    "id": "CRS, Beschluss vom 2017-04-03",
    "eli": null,
    "title": "Reglement über den Prospektversand und die Benützung der Plakatständer bei Volkswahlen",
@@ -1556,7 +1556,7 @@
   },
   {
    "slug": "1-6-1-behordenreglement",
-   "path": "1-6-1-behordenreglement",
+   "path": "1/1-6-1-behordenreglement",
    "id": null,
    "eli": null,
    "title": "Reglement über die Vergütung an Behörden, Kontrollorgane, Kommissionen und nebenamtliche Funktionen der Gemeinde Birsfelden",
@@ -1577,7 +1577,7 @@
   },
   {
    "slug": "1-6-1-1-2",
-   "path": "1-6-1-1-2",
+   "path": "1/1-6-1-1-2",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Reglement über die Vergütung an Behörden, Kontrollorgane, Kommissionen und nebenamtliche Funktionen (Behördenreglement)",
@@ -1598,7 +1598,7 @@
   },
   {
    "slug": "1-6-2-2",
-   "path": "1-6-2-2",
+   "path": "1/1-6-2-2",
    "id": null,
    "eli": null,
    "title": "Geschäftsordnung des Gemeinderates",
@@ -1619,7 +1619,7 @@
   },
   {
    "slug": "1-6-3-2",
-   "path": "1-6-3-2",
+   "path": "1/1-6-3-2",
    "id": "CRS, Beschluss vom 2011-04-04",
    "eli": null,
    "title": "Reglement für die Gemeindekommission",
@@ -1640,7 +1640,7 @@
   },
   {
    "slug": "1-6-4-2",
-   "path": "1-6-4-2",
+   "path": "1/1-6-4-2",
    "id": null,
    "eli": null,
    "title": "Kompetenzordnung",
@@ -1661,7 +1661,7 @@
   },
   {
    "slug": "1-6-6-2",
-   "path": "1-6-6-2",
+   "path": "1/1-6-6-2",
    "id": null,
    "eli": null,
    "title": "Verordnung der Bau- und Planungskommission (BPK)",
@@ -1682,7 +1682,7 @@
   },
   {
    "slug": "1-7-1-1-2",
-   "path": "1-7-1-1-2",
+   "path": "1/1-7-1-1-2",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Personalreglement",
@@ -1703,7 +1703,7 @@
   },
   {
    "slug": "1-7-1-2-2",
-   "path": "1-7-1-2-2",
+   "path": "1/1-7-1-2-2",
    "id": "CRS, Beschluss vom 2023-02-14",
    "eli": null,
    "title": "Verordnung Arbeiten im Home-Office",
@@ -1724,7 +1724,7 @@
   },
   {
    "slug": "1-7-1-3-2",
-   "path": "1-7-1-3-2",
+   "path": "1/1-7-1-3-2",
    "id": "CRS, Beschluss vom 2023-12-19",
    "eli": null,
    "title": "Verordnung über den Schutz der Persönlichkeit (Schutz vor allen Formen von Diskriminierung, Mobbing und sexueller Belästigung)",
@@ -1745,7 +1745,7 @@
   },
   {
    "slug": "1-7-3-2",
-   "path": "1-7-3-2",
+   "path": "1/1-7-3-2",
    "id": "CRS, Beschluss vom 2022-09-06",
    "eli": null,
    "title": "Vereinbarung über die Organisation, die Rechte, Pflichten und Aufgaben des Personalrates",
@@ -1766,7 +1766,7 @@
   },
   {
    "slug": "1-7-4-2",
-   "path": "1-7-4-2",
+   "path": "1/1-7-4-2",
    "id": "CRS, Beschluss vom 1995-10-24",
    "eli": null,
    "title": "Verordnung über das betriebliche Vorschlagswesen",
@@ -1787,7 +1787,7 @@
   },
   {
    "slug": "4-1-1-feb-reglement",
-   "path": "4-1-1-feb-reglement",
+   "path": "4/4-1-1-feb-reglement",
    "id": null,
    "eli": null,
    "title": "Reglement über die familienergänzende Kinderbetreuung",
@@ -1808,7 +1808,7 @@
   },
   {
    "slug": "4-1-1-1-feb-verordnung",
-   "path": "4-1-1-1-feb-verordnung",
+   "path": "4/4-1-1-1-feb-verordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Reglement über die familienergänzende Kinderbetreuung",
@@ -1829,7 +1829,7 @@
   },
   {
    "slug": "4-2-3-2",
-   "path": "4-2-3-2",
+   "path": "4/4-2-3-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die Kinder- und Jugendzahnpflege",
@@ -1850,7 +1850,7 @@
   },
   {
    "slug": "4-3-1",
-   "path": "4-3-1",
+   "path": "4/4-3-1",
    "id": null,
    "eli": null,
    "title": "Reglement betreffend die Musikschule",
@@ -1871,7 +1871,7 @@
   },
   {
    "slug": "4-7-1-2",
-   "path": "4-7-1-2",
+   "path": "4/4-7-1-2",
    "id": "CRS, Beschluss vom 2007-12-17",
    "eli": null,
    "title": "Reglement betreffend die Jugendbibliothek",
@@ -1892,7 +1892,7 @@
   },
   {
    "slug": "4-7-1-1-2",
-   "path": "4-7-1-1-2",
+   "path": "4/4-7-1-1-2",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Reglement betreffend die Freizeit- und Schulbibliothek",
@@ -1913,7 +1913,7 @@
   },
   {
    "slug": "4-7-2-2",
-   "path": "4-7-2-2",
+   "path": "4/4-7-2-2",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend das Birsfelder Museum",
@@ -1934,7 +1934,7 @@
   },
   {
    "slug": "4-7-3-2",
-   "path": "4-7-3-2",
+   "path": "4/4-7-3-2",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend den Preis für Birsfelder Freiwilligenarbeit",
@@ -1955,7 +1955,7 @@
   },
   {
    "slug": "5-1-1-2",
-   "path": "5-1-1-2",
+   "path": "5/5-1-1-2",
    "id": "CRS, Beschluss vom 2023-03-27",
    "eli": null,
    "title": "Polizeireglement",
@@ -1976,7 +1976,7 @@
   },
   {
    "slug": "5-5-1-feuerwehreglement",
-   "path": "5-5-1-feuerwehreglement",
+   "path": "5/5-5-1-feuerwehreglement",
    "id": null,
    "eli": null,
    "title": "Reglement über die Feuerwehr",
@@ -1997,7 +1997,7 @@
   },
   {
    "slug": "5-5-1-1-2",
-   "path": "5-5-1-1-2",
+   "path": "5/5-5-1-1-2",
    "id": "CRS, Beschluss vom 2016-04-19",
    "eli": null,
    "title": "Verordnung zum Feuerwehrreglement",
@@ -2018,7 +2018,7 @@
   },
   {
    "slug": "6-1-1-2",
-   "path": "6-1-1-2",
+   "path": "6/6-1-1-2",
    "id": "CRS, Beschluss vom 2010-03-22",
    "eli": null,
    "title": "Reglement betreffend die Globalbudgetierung",
@@ -2039,7 +2039,7 @@
   },
   {
    "slug": "6-1-2-2",
-   "path": "6-1-2-2",
+   "path": "6/6-1-2-2",
    "id": "CRS, Beschluss vom 2020-09-21",
    "eli": null,
    "title": "Reglement betreffend den globalen Leistungsauftrag",
@@ -2060,7 +2060,7 @@
   },
   {
    "slug": "6-3-1-2",
-   "path": "6-3-1-2",
+   "path": "6/6-3-1-2",
    "id": "CRS, Beschluss vom 2014-09-29",
    "eli": null,
    "title": "Steuerreglement",
@@ -2081,7 +2081,7 @@
   },
   {
    "slug": "6-4-1-2",
-   "path": "6-4-1-2",
+   "path": "6/6-4-1-2",
    "id": null,
    "eli": null,
    "title": "Gebührenordnung",
@@ -2102,7 +2102,7 @@
   },
   {
    "slug": "6-6-1-2",
-   "path": "6-6-1-2",
+   "path": "6/6-6-1-2",
    "id": null,
    "eli": null,
    "title": "Benutzungsordnung Schwimmhalle Birsfelden",
@@ -2123,7 +2123,7 @@
   },
   {
    "slug": "6-6-1-1-2",
-   "path": "6-6-1-1-2",
+   "path": "6/6-6-1-1-2",
    "id": "CRS, Beschluss vom 2020-11-10",
    "eli": null,
    "title": "Betriebsordnung zur Videoüberwachung in der Turn- und Schwimmhalle Birsfelden",
@@ -2144,7 +2144,7 @@
   },
   {
    "slug": "6-6-2-2",
-   "path": "6-6-2-2",
+   "path": "6/6-6-2-2",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend die Benützung der öffentlichen Gebäude, Anlagen und Einrichtungen",
@@ -2165,7 +2165,7 @@
   },
   {
    "slug": "6-6-3-2",
-   "path": "6-6-3-2",
+   "path": "6/6-6-3-2",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend die Benützung der Sporthalle",
@@ -2186,7 +2186,7 @@
   },
   {
    "slug": "6-6-4-2",
-   "path": "6-6-4-2",
+   "path": "6/6-6-4-2",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend die Benutzung der Sportanlage «Sternenfeld»",
@@ -2207,7 +2207,7 @@
   },
   {
    "slug": "6-8-1-2",
-   "path": "6-8-1-2",
+   "path": "6/6-8-1-2",
    "id": "CRS, Beschluss vom 2024-02-06",
    "eli": null,
    "title": "Beschaffungsordnung",
@@ -2228,7 +2228,7 @@
   },
   {
    "slug": "7-1-1",
-   "path": "7-1-1",
+   "path": "7/7-1-1",
    "id": null,
    "eli": null,
    "title": "Zonenreglement Siedlung",
@@ -2249,7 +2249,7 @@
   },
   {
    "slug": "7-1-2-parkplatzreglement",
-   "path": "7-1-2-parkplatzreglement",
+   "path": "7/7-1-2-parkplatzreglement",
    "id": "CRS, Beschluss vom 1988-09-19",
    "eli": null,
    "title": "Reglement über die Erstellung von privaten Parkplätzen",
@@ -2270,7 +2270,7 @@
   },
   {
    "slug": "7-3-1-2",
-   "path": "7-3-1-2",
+   "path": "7/7-3-1-2",
    "id": "CRS, Beschluss vom 2024-06-24",
    "eli": null,
    "title": "Reglement über die Feuerungskontrolle",
@@ -2291,7 +2291,7 @@
   },
   {
    "slug": "7-3-1-1-2",
-   "path": "7-3-1-1-2",
+   "path": "7/7-3-1-1-2",
    "id": "CRS, Beschluss vom 2024-09-24",
    "eli": null,
    "title": "Verordnung über die Feuerungskontrolle",
@@ -2312,7 +2312,7 @@
   },
   {
    "slug": "7-4-3-1-2",
-   "path": "7-4-3-1-2",
+   "path": "7/7-4-3-1-2",
    "id": "CRS, Beschluss vom 2005-10-24",
    "eli": null,
    "title": "Wasserreglement",
@@ -2333,7 +2333,7 @@
   },
   {
    "slug": "7-4-3-1-1-2",
-   "path": "7-4-3-1-1-2",
+   "path": "7/7-4-3-1-1-2",
    "id": "CRS 2025-13",
    "eli": null,
    "title": "Verordung zum Wasserreglement",
@@ -2354,7 +2354,7 @@
   },
   {
    "slug": "7-4-3-2-2",
-   "path": "7-4-3-2-2",
+   "path": "7/7-4-3-2-2",
    "id": null,
    "eli": null,
    "title": "Abwasserreglement",
@@ -2375,7 +2375,7 @@
   },
   {
    "slug": "7-4-3-2-1-2",
-   "path": "7-4-3-2-1-2",
+   "path": "7/7-4-3-2-1-2",
    "id": "CRS 2025-06",
    "eli": null,
    "title": "Verordnung zum Abwasserreglement",
@@ -2396,7 +2396,7 @@
   },
   {
    "slug": "7-4-4-1-2",
-   "path": "7-4-4-1-2",
+   "path": "7/7-4-4-1-2",
    "id": "CRS, Beschluss vom 1992-09-21",
    "eli": null,
    "title": "Abfallreglement",
@@ -2417,7 +2417,7 @@
   },
   {
    "slug": "7-4-4-1-1-2",
-   "path": "7-4-4-1-1-2",
+   "path": "7/7-4-4-1-1-2",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Abfallreglement",
@@ -2438,7 +2438,7 @@
   },
   {
    "slug": "7-4-5-1-2",
-   "path": "7-4-5-1-2",
+   "path": "7/7-4-5-1-2",
    "id": null,
    "eli": null,
    "title": "Reglement über das Multimedianetz (MMN)",
@@ -2459,7 +2459,7 @@
   },
   {
    "slug": "7-4-5-1-1-2",
-   "path": "7-4-5-1-1-2",
+   "path": "7/7-4-5-1-1-2",
    "id": null,
    "eli": null,
    "title": "Ausführungsverordnung zum Reglement über das Multimedianetz (MMN) Birsfelden.",
@@ -2480,7 +2480,7 @@
   },
   {
    "slug": "7-6-1",
-   "path": "7-6-1",
+   "path": "7/7-6-1",
    "id": null,
    "eli": null,
    "title": "Strassenreglement",
@@ -2501,7 +2501,7 @@
   },
   {
    "slug": "7-6-3-2",
-   "path": "7-6-3-2",
+   "path": "7/7-6-3-2",
    "id": "CRS, Beschluss vom 1991-03-18",
    "eli": null,
    "title": "Reglement über Reklamen und Signale",
@@ -2522,7 +2522,7 @@
   },
   {
    "slug": "7-6-3-1",
-   "path": "7-6-3-1",
+   "path": "7/7-6-3-1",
    "id": "CRS, Beschluss vom 1998-03-17",
    "eli": null,
    "title": "Ausführungs- und Gebührenordnung zum Reglement über Reklamen und Signale",
@@ -2543,7 +2543,7 @@
   },
   {
    "slug": "7-6-4",
-   "path": "7-6-4",
+   "path": "7/7-6-4",
    "id": null,
    "eli": null,
    "title": "Verordnung Teilfahrverbot Gemeindestrassen mit automatischer Durchfahrtskontrolle",
@@ -2564,7 +2564,7 @@
   },
   {
    "slug": "7-7-1",
-   "path": "7-7-1",
+   "path": "7/7-7-1",
    "id": null,
    "eli": null,
    "title": "Reglement über das unbeschränkte Parkieren",
@@ -2585,7 +2585,7 @@
   },
   {
    "slug": "7-7-1-1-2",
-   "path": "7-7-1-1-2",
+   "path": "7/7-7-1-1-2",
    "id": null,
    "eli": null,
    "title": "Ausführungsverordnung zum Reglement über das unbeschränkte Parkieren",
@@ -2606,7 +2606,7 @@
   },
   {
    "slug": "7-7-2",
-   "path": "7-7-2",
+   "path": "7/7-7-2",
    "id": null,
    "eli": null,
    "title": "Allmendverordnung",
@@ -2627,7 +2627,7 @@
   },
   {
    "slug": "8-2-1-2",
-   "path": "8-2-1-2",
+   "path": "8/8-2-1-2",
    "id": null,
    "eli": null,
    "title": "Reglement über das Bestattungs- und Friedhofswesen",
@@ -2648,7 +2648,7 @@
   },
   {
    "slug": "8-2-1-1-2",
-   "path": "8-2-1-1-2",
+   "path": "8/8-2-1-1-2",
    "id": "CRS, Beschluss vom 2020-03-24",
    "eli": null,
    "title": "Ausführungs- und Gebührenordnung zum Reglement über das Bestattungs- und Friedhofwesen",
@@ -2669,7 +2669,7 @@
   },
   {
    "slug": "8-3-1-2",
-   "path": "8-3-1-2",
+   "path": "8/8-3-1-2",
    "id": "CRS, Beschluss vom 2017-05-11",
    "eli": null,
    "title": "Reglement über die Hundehaltung",
@@ -2690,7 +2690,7 @@
   },
   {
    "slug": "8-7-1-2",
-   "path": "8-7-1-2",
+   "path": "8/8-7-1-2",
    "id": null,
    "eli": null,
    "title": "Treffpunkt Lavater: Benutzervorschriften",
@@ -2711,7 +2711,7 @@
   },
   {
    "slug": "8-7-2-2",
-   "path": "8-7-2-2",
+   "path": "8/8-7-2-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die Begrenzung von Zusatzbeiträgen zu den Ergänzungsleistungen",
@@ -2732,7 +2732,7 @@
   },
   {
    "slug": "8-7-2-1-2",
-   "path": "8-7-2-1-2",
+   "path": "8/8-7-2-1-2",
    "id": "CRS, Beschluss vom 2018-12-18",
    "eli": null,
    "title": "Verordnung zum Reglement über die Begrenzung von Zusatzbeiträgen zu den Ergänzungsleistungen",
@@ -2753,7 +2753,7 @@
   },
   {
    "slug": "8-7-3-2",
-   "path": "8-7-3-2",
+   "path": "8/8-7-3-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die Organisation der Sozialhilfe",
@@ -2774,7 +2774,7 @@
   },
   {
    "slug": "8-7-3-1-2",
-   "path": "8-7-3-1-2",
+   "path": "8/8-7-3-1-2",
    "id": "CRS, Beschluss vom 2007-12-04",
    "eli": null,
    "title": "Verordnung zum Reglement über die Organisation der Sozialhilfe",
@@ -2795,7 +2795,7 @@
   },
   {
    "slug": "8-8-1-2",
-   "path": "8-8-1-2",
+   "path": "8/8-8-1-2",
    "id": "CRS, Beschluss vom 2024-06-24",
    "eli": null,
    "title": "Reglement über die Ausrichtung von Mietzinsbeiträgen",
@@ -2816,7 +2816,7 @@
   },
   {
    "slug": "8-8-1-1-2",
-   "path": "8-8-1-1-2",
+   "path": "8/8-8-1-1-2",
    "id": "CRS, Beschluss vom 2024-10-22",
    "eli": null,
    "title": "Verordnung zum Reglement über die Ausrichtung von Mietzinsbeiträgen",
@@ -2837,7 +2837,7 @@
   },
   {
    "slug": "8-8-2-2",
-   "path": "8-8-2-2",
+   "path": "8/8-8-2-2",
    "id": "CRS, Beschluss vom 2019-12-16",
    "eli": null,
    "title": "Reglement zur Förderung der Wohnungsvielfalt und des preisgünstigen Wohnangebots",
@@ -2858,7 +2858,7 @@
   },
   {
    "slug": "8-8-3-2",
-   "path": "8-8-3-2",
+   "path": "8/8-8-3-2",
    "id": "CRS, Beschluss vom 1999-11-09",
    "eli": null,
    "title": "Gemeinderatsverordnung über den Wohnungsexperten bzw. die Wohnungsexpertin",
@@ -2879,7 +2879,7 @@
   },
   {
    "slug": "9-5-1-2-2",
-   "path": "9-5-1-2-2",
+   "path": "9/9-5-1-2-2",
    "id": null,
    "eli": null,
    "title": "Vollzugs- und Gebührenordnung zum Marktreglement der Einwohnergemeinde Birsfelden",
@@ -2900,7 +2900,7 @@
   },
   {
    "slug": "9-5-2-2",
-   "path": "9-5-2-2",
+   "path": "9/9-5-2-2",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Erteilung von Gelegenheitswirtschaftsbewilligungen und Freinachtbewilligungen",
